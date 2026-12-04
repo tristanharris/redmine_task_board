@@ -1,5 +1,4 @@
 class TaskBoardColumn < ActiveRecord::Base
-  unloadable
   belongs_to :project
   has_many :status_buckets
   has_many :issue_statuses, :through => :status_buckets

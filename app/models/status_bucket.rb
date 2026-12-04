@@ -4,5 +4,4 @@ class StatusBucket < ActiveRecord::Base
   }
   belongs_to :issue_status
   belongs_to :task_board_column
-  unloadable
 end

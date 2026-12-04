@@ -1,6 +1,4 @@
 class MyTaskboardController < ApplicationController
-  unloadable
-
   before_action :my_account_or_admin
 
   def my_index

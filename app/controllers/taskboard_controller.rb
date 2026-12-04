@@ -1,6 +1,4 @@
 class TaskboardController < ApplicationController
-  unloadable
-
   before_action :find_project
   before_action :authorize
   helper_method :column_manager_locals
