@@ -1,4 +1,4 @@
-class StatusBucket < ActiveRecord::Base
+class StatusBucket < (defined?(ApplicationRecord) == 'constant' ? ApplicationRecord : ActiveRecord::Base)
   default_scope {
   	order('weight ASC')
   }

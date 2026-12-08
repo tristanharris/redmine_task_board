@@ -1,4 +1,4 @@
-class TaskBoardColumn < ActiveRecord::Base
+class TaskBoardColumn < (defined?(ApplicationRecord) == 'constant' ? ApplicationRecord : ActiveRecord::Base)
   belongs_to :project
   has_many :status_buckets
   has_many :issue_statuses, :through => :status_buckets
